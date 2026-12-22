@@ -1,16 +1,14 @@
-## Hi there 👋
+<img src="assets/hero.svg" width="100%" alt="Ajinkya Bane, aspiring data analyst" />
 
-<!--
-**ajinkyabane01-cpu/ajinkyabane01-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/about.svg" width="100%" alt="B.Com student in Thane looking for data analyst roles" />
 
-Here are some ideas to get you started:
+<img src="assets/skills.svg" width="100%" alt="Excel, SQL, Power BI, Python, Tableau" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/projects.svg" width="100%" alt="Uber, telco churn, road accident and ecommerce projects" />
+
+<img src="https://raw.githubusercontent.com/ajinkyabane01-cpu/ajinkyabane01-cpu/output/snake.svg" width="100%" alt="Snake animation on my contribution graph" />
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ajinkya-bane-919753429">LinkedIn</a> |
+  <a href="mailto:ajinkyabane01@gmail.com">Email</a>
+</p>

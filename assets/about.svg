@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="About me: B.Com student at Mumbai University, graduating 2027. Building portfolio projects in Power BI and SQL. Based in Thane, India. Looking for Data Analyst fresher roles">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow 1.2s ease-out both}
+@keyframes grow{from{transform:scaleY(0)}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect width="1000" height="260" rx="20" fill="#0f2a3d"/><text x="56" y="62" font-size="28" font-weight="700" fill="#f5f7fa">About me</text><circle cx="62" cy="102" r="5" fill="#f2b632"/><text x="84" y="108" font-size="20" font-weight="400" fill="#a9bfcd">B.Com student at Mumbai University, graduating 2027</text><circle cx="62" cy="142" r="5" fill="#f2b632"/><text x="84" y="148" font-size="20" font-weight="400" fill="#a9bfcd">Building portfolio projects in Power BI and SQL</text><circle cx="62" cy="182" r="5" fill="#f2b632"/><text x="84" y="188" font-size="20" font-weight="400" fill="#a9bfcd">Based in Thane, India</text><circle cx="62" cy="222" r="5" fill="#f2b632"/><text x="84" y="228" font-size="20" font-weight="400" fill="#a9bfcd">Looking for Data Analyst fresher roles</text></svg>
